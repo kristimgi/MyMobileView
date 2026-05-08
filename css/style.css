@@ -1,0 +1,256 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap');
+
+:root {
+    --primary-color-text: #042B4E;
+    --primary-color-headlines: #D6DFE9;
+    --primary-color-buttons: #F4C9C9;
+    --primary-color-background: #efefef;
+}
+
+.container {
+    width: 100%;
+    color: var(--primary-color-text);
+}
+
+* {
+    font-family: "Playfair" serif;
+
+}
+
+
+.menu {
+    display: grid;
+    width: 100%;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+  
+}
+
+
+.line {
+    width: 23px;
+    height: 3px;
+    background-color: var(--primary-color-text);
+    border-radius: 8px;
+    margin: 3px 0;
+
+}
+
+.menu-panel {
+    position: absolute;
+    right: -260px;
+    top: 0;
+    width: 260px;
+    height: 513px;
+    background-color: #D6DFE9;
+    font-size: 28px;
+    text-transform: uppercase;
+    text-align: center;
+    border-radius: 20px;
+    padding: 32px;
+    box-sizing: border-box;
+    transition: right 1s ease-in-out;
+
+}
+
+
+.menu-panel ul {
+    list-style: none;
+    padding: 0;
+}
+
+.menu-panel ul li {
+    margin-bottom: 32px;
+}
+
+.menu-panel ul li a {
+    color: var(--primary-color-text);
+    text-decoration: none;
+}
+
+.menu-panel.active {
+    right: 0;
+}
+
+.hamburger {
+    display: flex;
+    flex-direction: column;
+    width: 30px;
+    height: 30px;
+    justify-content: space-between;
+    align-items: center;
+    border:3px solid var(--primary-color-buttons);
+    border-radius: 7px;
+    background-color: var(--primary-color-buttons);
+    margin: 19px;
+
+    
+
+}
+.logo-span {
+    display: inline-block;
+    margin: 20px;
+    font-weight: 500;
+    font-optical-sizing: auto;
+    font-size: 28px;
+    padding-right: 100px;
+}
+
+
+.profile {
+    text-align: center;
+}
+.profile-image img {
+    display: inline-block;
+    width: 171px;
+    height: 171px;
+    border-radius: 50%;
+    object-fit: cover;
+
+}
+
+hr {
+    width: 160px;
+    height: 4px;
+    background-color: #F4C9C9;
+    border-radius: 7px;
+    border: none;
+    margin-top: 30px;
+    
+
+}
+
+.headline h3 {
+    font-family: Playfair, serif;
+    font-size: 32px;
+    text-align: center;
+    color: var(--primary-color-text);
+    margin: 0;
+    
+}
+
+.frame {
+    width: 100%;
+    text-align: center; 
+}
+
+.frame img {
+    display: inline-block;
+    width: 296px;
+    height: 165px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 10px; 
+}
+
+.my-clients {
+    width: 100%;
+
+}
+
+.card {
+    width: 100%;
+    text-align: center;
+    margin-top: 24px;    
+}
+
+.card h4 {
+    font-family: Playfair, serif;
+    font-size: 20px;
+    margin: 5px;
+
+}
+.card span {
+display: inline-block;
+color: var(--primary-color-text);
+background-color: var(--primary-color-buttons);
+opacity: 2;
+padding: 5px;
+margin: 4px;
+border-radius: 5px;
+
+}
+
+.card p {
+    margin: 15px;
+    
+}
+
+.contact {
+    width: 100%;
+    text-align: center;
+    padding-top: 32px;
+    
+}
+
+.contact button {
+    border: none;
+    font-family: Playfair, serif, bold;
+    font-size: 20px;
+    background-color: var(--primary-color-headlines);
+    border-radius: 5px;
+    padding: 5px 51px;
+    color: var(--primary-color-text);
+    margin: 32px;
+    font-weight: bold;
+    
+}
+
+
+.social-media {
+    width: 100%;
+    text-align: center;
+    padding-top: 48px;   
+}
+
+
+.social-media-icons ul {
+    list-style:none;
+    padding: 0;    
+}
+
+.social-media-icons ul li {
+    display: inline-block;
+    margin: 5px;
+    
+}
+
+footer {
+    text-align: center;
+    padding-top: 48px;
+}
+
+.menu-list {
+    display: none;
+}
+
+.profile-learn-more {
+    display: none; 
+}
+
+.my-works-intro {
+    display: none;
+}
+
+.gallery-item {
+    display: none;
+}
+
+.contact-form {
+    display: none;
+
+}
+
+.contact-details {
+    display: none;
+}
+
+#contact-me-headline {
+    display: none;
+}
+
+
+.contact-intro {
+    display: none;
+}
+
